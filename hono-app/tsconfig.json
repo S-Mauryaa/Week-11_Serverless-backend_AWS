@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "skipLibCheck": true,
+
+    "lib": ["ESNext", "WebWorker"],       // ✅ Enable console, Request, Response, URL, crypto, etc.
+
+    "types": ["@cloudflare/workers-types"],  // ✅ Add Cloudflare Worker types
+
+    "jsx": "react-jsx",
+    "jsxImportSource": "hono/jsx"
+  }
+}
